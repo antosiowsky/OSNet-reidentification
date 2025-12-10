@@ -1,0 +1,30 @@
+# Person Re-identification System - Zależności
+# ==============================================
+
+# Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Re-identification Library (OSNet)
+torchreid>=1.4.0
+
+# Object Detection (YOLOv8)
+ultralytics>=8.0.0
+
+# Computer Vision
+opencv-python>=4.8.0
+
+# Numerical Computing
+numpy>=1.24.0
+scipy>=1.10.0  # Hungarian algorithm (linear_sum_assignment)
+
+# Progress bars and utilities
+tqdm>=4.65.0
+
+# CLI argument parsing (built-in, ale dla pewności)
+# argparse  # Built-in w Python 3.2+
+
+# Optional: GPU acceleration
+# --extra-index-url https://download.pytorch.org/whl/cu118
+# torch==2.0.0+cu118
+# torchvision==0.15.0+cu118
